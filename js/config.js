@@ -1,6 +1,6 @@
 /** Configuración central de Feria Científica. */
 window.FERIA_CONFIG = Object.freeze({
-  API_URL: "https://script.google.com/macros/s/AKfycbzRhvoUGgOEcqq2p5sMxXScBiJMiggEfzKKmQxTCEmzbm3GYum940-fTl5pAM1Ebue5/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbwpgCDYLl5LVvOOYgq6l3wte7g0yszn2JExID7N0bnhK7jJITFfIEZ7LNb_qLIvDdk/exec",
 
   EDICION: 2027,
 
